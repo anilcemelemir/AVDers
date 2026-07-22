@@ -1,0 +1,23 @@
+# Dependencies (installed via composer in Docker)
+/vendor/
+
+# Environment / secrets
+.env
+*.env
+!.env.example
+
+# Docker volumes / data
+mysql_data/
+
+# Logs
+*.log
+/logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts
+*.cache
