@@ -51,7 +51,7 @@ async function loadMySchedule() {
         container.innerHTML = renderWeekGrid(sections);
     } catch (e) {
         console.error('Failed to load schedule:', e);
-        container.innerHTML = '<div class="empty-state"><p>Error loading schedule</p></div>';
+        container.innerHTML = '<div class="empty-state"><p><?= e(__('msg.error')) ?></p></div>';
     }
 }
 

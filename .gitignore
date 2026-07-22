@@ -21,3 +21,10 @@ Thumbs.db
 
 # Build artifacts
 *.cache
+
+# User uploads (runtime content, not source). Keep the dir, ignore its files.
+/public/uploads/*
+!/public/uploads/.gitkeep
+
+# Local index backup created during recovery
+.git/index.corrupt.bak

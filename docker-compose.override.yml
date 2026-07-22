@@ -1,0 +1,17 @@
+# Local development port overrides (auto-merged by `docker compose`).
+# `!override` fully REPLACES the base port list instead of appending to it,
+# so we don't inherit 80/8080/3306 which clash with other running stacks.
+services:
+  app:
+    ports: !override
+      - "8095:80"
+    volumes:
+      # Writable mount for CMS uploads (rest of ./public stays read-only).
+      # Nested over the base ro mount so logos/images can be saved & persisted.
+      - ./public/uploads:/var/www/html/public/uploads
+  db:
+    ports: !override
+      - "3308:3306"
+  phpmyadmin:
+    ports: !override
+      - "8096:80"

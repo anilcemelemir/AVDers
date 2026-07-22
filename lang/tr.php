@@ -17,6 +17,7 @@ return [
     'nav.logout' => 'Çıkış',
     'nav.login' => 'Giriş',
     'nav.register' => 'Kayıt Ol',
+    'nav.dashboard' => 'Panel',
 
     // App
     'app.title' => 'Ders Programı Planlayıcı',
@@ -176,6 +177,7 @@ return [
     // Messages (additional)
     'msg.loading' => 'Yükleniyor...',
     'msg.no_data' => 'Veri bulunamadı',
+    'msg.success' => 'İşlem başarılı!',
 
     // Validation
     'validation.required' => ':field alanı zorunludur',

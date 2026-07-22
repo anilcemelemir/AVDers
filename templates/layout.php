@@ -52,12 +52,16 @@ $siteLogo = $seoSettings['logo'] ?? '';
         <aside class="sidebar">
             <div class="sidebar-header">
                 <div class="logo">
+                    <?php if (!empty($siteLogo)): ?>
+                    <img src="<?= e($siteLogo) ?>" alt="<?= e($siteTitle) ?>" class="logo-img">
+                    <?php else: ?>
                     <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <rect x="3" y="4" width="18" height="16" rx="2"/>
                         <path d="M3 10h18"/>
                         <path d="M8 4v16"/>
                     </svg>
                     <span class="logo-text">AVDers</span>
+                    <?php endif; ?>
                 </div>
             </div>
             

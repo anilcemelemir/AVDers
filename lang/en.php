@@ -17,6 +17,7 @@ return [
     'nav.logout' => 'Logout',
     'nav.login' => 'Login',
     'nav.register' => 'Register',
+    'nav.dashboard' => 'Dashboard',
 
     // App
     'app.title' => 'Course Schedule Planner',
@@ -176,6 +177,7 @@ return [
     // Messages (additional)
     'msg.loading' => 'Loading...',
     'msg.no_data' => 'No data found',
+    'msg.success' => 'Success!',
 
     // Validation
     'validation.required' => 'The :field field is required',

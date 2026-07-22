@@ -1,3 +1,7 @@
+<?php
+$__seo = \App\Models\SiteSettings::get('seo') ?? [];
+$siteLogo = $__seo['logo'] ?? '';
+?>
 <!DOCTYPE html>
 <html lang="<?= App\I18n\Translator::getInstance()->getLocale() ?>">
 <head>
@@ -31,6 +35,14 @@
             -webkit-text-fill-color: transparent;
             background-clip: text;
             margin-bottom: 0.5rem;
+        }
+        .auth-logo-img {
+            height: 120px;
+            width: auto;
+            max-width: 300px;
+            object-fit: contain;
+            margin: 0 auto 0.5rem;
+            display: block;
         }
         .auth-subtitle {
             color: var(--color-text-secondary);
@@ -105,8 +117,11 @@
     <div class="auth-page">
         <div class="auth-container">
             <div class="auth-header">
+                <?php if (!empty($siteLogo)): ?>
+                <img src="<?= e($siteLogo) ?>" alt="AVDers" class="auth-logo-img">
+                <?php else: ?>
                 <h1 class="auth-logo">AVDers</h1>
-                <p class="auth-subtitle"><?= e(__('app.tagline')) ?></p>
+                <?php endif; ?>
             </div>
             
             <div class="auth-card">

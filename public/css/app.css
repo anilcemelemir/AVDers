@@ -4,30 +4,31 @@
  */
 
 :root {
-    /* Colors */
-    --color-bg: #0f0f1a;
-    --color-bg-secondary: #1a1a2e;
-    --color-surface: rgba(255, 255, 255, 0.03);
-    --color-surface-hover: rgba(255, 255, 255, 0.06);
-    --color-border: rgba(255, 255, 255, 0.08);
-    --color-border-hover: rgba(255, 255, 255, 0.15);
+    /* Colors — Deep Forest & Champagne (single theme) */
+    --color-bg: #102C26;
+    --color-bg-secondary: #0B1F1A;
+    --color-surface: rgba(247, 231, 206, 0.04);
+    --color-surface-hover: rgba(247, 231, 206, 0.08);
+    --color-border: rgba(247, 231, 206, 0.12);
+    --color-border-hover: rgba(247, 231, 206, 0.24);
 
-    --color-text: #f0f0f5;
-    --color-text-secondary: rgba(255, 255, 255, 0.6);
-    --color-text-muted: rgba(255, 255, 255, 0.4);
+    --color-text: #F4ECDA;
+    --color-text-secondary: rgba(247, 231, 206, 0.66);
+    --color-text-muted: rgba(247, 231, 206, 0.42);
 
-    --color-primary: #6366f1;
-    --color-primary-hover: #818cf8;
-    --color-primary-glow: rgba(99, 102, 241, 0.3);
+    --color-primary: #F7E7CE;
+    --color-primary-hover: #FBF3E2;
+    --color-primary-glow: rgba(247, 231, 206, 0.28);
+    --color-on-primary: #102C26;
 
-    --color-secondary: #22d3ee;
-    --color-success: #10b981;
-    --color-warning: #f59e0b;
-    --color-danger: #ef4444;
+    --color-secondary: #7FB8A4;
+    --color-success: #6FCF97;
+    --color-warning: #E0B15E;
+    --color-danger: #E0897B;
 
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
-    --gradient-surface: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    --gradient-primary: linear-gradient(135deg, #F7E7CE 0%, #D9BE94 100%);
+    --gradient-surface: linear-gradient(135deg, rgba(247, 231, 206, 0.06) 0%, rgba(247, 231, 206, 0.02) 100%);
 
     /* Shadows */
     --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
@@ -82,8 +83,8 @@ body::before {
     right: 0;
     bottom: 0;
     background:
-        radial-gradient(ellipse 80% 50% at 20% 40%, rgba(99, 102, 241, 0.15) 0%, transparent 50%),
-        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(139, 92, 246, 0.1) 0%, transparent 50%);
+        radial-gradient(ellipse 80% 50% at 20% 40%, rgba(247, 231, 206, 0.10) 0%, transparent 50%),
+        radial-gradient(ellipse 60% 40% at 80% 60%, rgba(127, 184, 164, 0.08) 0%, transparent 50%);
     pointer-events: none;
     z-index: -1;
 }
@@ -124,6 +125,13 @@ body::before {
     color: var(--color-primary);
 }
 
+.logo-img {
+    height: 72px;
+    width: auto;
+    max-width: 210px;
+    object-fit: contain;
+}
+
 .logo-text {
     font-size: 1rem;
     font-weight: 600;
@@ -160,7 +168,7 @@ body::before {
 
 .nav-item.active {
     color: var(--color-primary);
-    background: rgba(99, 102, 241, 0.1);
+    background: rgba(247, 231, 206, 0.1);
 }
 
 .nav-icon {
@@ -334,7 +342,7 @@ body::before {
 }
 
 .stats-icon-blue {
-    background: rgba(99, 102, 241, 0.15);
+    background: rgba(247, 231, 206, 0.15);
     color: var(--color-primary);
 }
 
@@ -344,8 +352,8 @@ body::before {
 }
 
 .stats-icon-purple {
-    background: rgba(139, 92, 246, 0.15);
-    color: #8b5cf6;
+    background: rgba(127, 184, 164, 0.15);
+    color: var(--color-secondary);
 }
 
 .stats-info {
@@ -423,8 +431,9 @@ body::before {
 
 .btn-primary {
     background: var(--gradient-primary);
-    color: white;
-    box-shadow: var(--shadow-sm), 0 0 20px rgba(99, 102, 241, 0.2);
+    color: var(--color-on-primary);
+    font-weight: 600;
+    box-shadow: var(--shadow-sm), 0 0 20px rgba(247, 231, 206, 0.18);
 }
 
 .btn-primary:hover {
@@ -518,7 +527,7 @@ body::before {
 .form-control:focus {
     outline: none;
     border-color: var(--color-primary);
-    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+    box-shadow: 0 0 0 3px rgba(247, 231, 206, 0.15);
 }
 
 .form-control::placeholder {
@@ -592,7 +601,7 @@ body::before {
 }
 
 .day-checkbox:has(input:checked) {
-    background: rgba(99, 102, 241, 0.15);
+    background: rgba(247, 231, 206, 0.15);
     border-color: var(--color-primary);
 }
 
@@ -853,7 +862,7 @@ body::before {
 
 .schedules-info {
     padding: 0.75rem 1rem;
-    background: rgba(99, 102, 241, 0.1);
+    background: rgba(247, 231, 206, 0.1);
     border-radius: var(--radius-md);
     color: var(--color-primary);
     font-weight: 500;
